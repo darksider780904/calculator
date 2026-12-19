@@ -16,7 +16,8 @@ int main() {
     if (op == '+') cout << add(a, b) << endl;
     else if (op == '-') cout << subtract(a, b) << endl;
     else if (op == '/') {
-        cout << divide(a, b) << endl;
+        if (b == 0) cout << "Division by zero" << endl;
+        else cout << divide(a, b) << endl;
     }
     else cout << "Unknown operation" << endl;
     return 0;
